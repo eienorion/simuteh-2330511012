@@ -1,0 +1,6 @@
+Pertimbangan,Kondisi proyek,Bukti dari P11-P12
+Ketersediaan data,60 daun latih per kelas (sintetis),"F1 pada 10 daun per kelas: SVM 0.97, TL 0.75, CNN dari awal 0.22"
+Sumber daya komputasi,laptop atau Colab CPU; GPU tidak selalu ada,waktu latih SVM 2 detik vs TL fine-tuning 165 detik
+Interpretabilitas,petani dan pengepul perlu alasan penurunan mutu,SVM: persen bercak dan jumlah bercak dapat ditunjukkan langsung; CNN: perlu peta oklusi (Langkah 5.3)
+Kinerja pada data uji,pembagian data identik dengan P11,F1 makro SVM 0.983; TL fine-tuning 0.967
+Keputusan,SVM fitur rekayasa (P9-P11) sebagai model utama; transfer learning MobileNetV2 sebagai cadangan,"Data kecil (180 citra latih), komputasi terbatas, dan alasan keputusan harus dapat ditunjukkan kepada petani (persen dan jumlah bercak). F1 makro uji SVM 0.983 vs TL fine-tuning 0.967; waktu latih 2 detik vs 165 detik. Ditinjau ulang bila tersedia foto lapangan nyata dalam jumlah besar dengan variasi cahaya dan latar yang luas."

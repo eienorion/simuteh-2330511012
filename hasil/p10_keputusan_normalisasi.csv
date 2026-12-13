@@ -1,0 +1,5 @@
+Keputusan,Dipakai?,Metode dan parameter,Bukti
+Pelurusan perspektif,"Ya, jika keempat sudut nampan masuk bingkai","cari_nampan_v2 (Otsu V, cadangan rasio B/(B+R)), homografi ke 640 x 480",60/60 foto ditemukan; galat sudut rerata 2.70 px; IoU daun 0.990
+Penyeragaman arah daun,"Ya, khusus fitur yang peka arah (HOG, GLCM)","momen orde dua, putar lalu potong ke 512 x 256",sisa sudut maksimum 0.023 derajat (Langkah 3.1)
+Penyeragaman ukuran,Ya,praproses lebar 640 px,luas dalam mm2 tetap memerlukan acuan ukuran di foto
+Penjajaran foto berkala,"Ya, wajib dengan pola acuan","SIFT, rasio Lowe 0,75, RANSAC 5 px; inlier >= 4, rasio inlier >= 0.0, kemiripan >= 0.965",keberhasilan SIFT dengan pola 100%; 20 penjajaran baik ikut ditolak (TUGAS 4.4)

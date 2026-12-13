@@ -1,0 +1,15 @@
+{
+  "model": "SVC",
+  "C": 10,
+  "gamma": 1,
+  "kernel": "rbf",
+  "fitur": [
+    "persen_bercak",
+    "jumlah_bercak",
+    "persen_kuning",
+    "rerata_luas_bercak",
+    "simpang_H",
+    "simpang_R"
+  ],
+  "skor_cv": 0.9958
+}
