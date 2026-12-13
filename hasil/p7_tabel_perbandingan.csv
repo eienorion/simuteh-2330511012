@@ -1,0 +1,9 @@
+metode,rerata IoU,IoU kondisi terburuk,kondisi terburuk,rerata Dice,waktu (ms)
+Otsu S + dirapikan,0.993,0.979,kontras_rendah,0.996,8.509
+Otsu S,0.975,0.893,kontras_rendah,0.985,1.819
+adaptif S 401,0.943,0.831,kontras_rendah,0.967,3.163
+Otsu Gray,0.878,0.438,bayangan,0.917,0.585
+region growing S tol=25,0.872,0.74,gelap,0.904,2.146
+K-means HS K=3,0.826,0.412,kontras_rendah,0.841,148.087
+adaptif Gray 401,0.817,0.691,bayangan,0.896,46.281
+global Gray 127,0.576,0.161,kontras_rendah,0.65,0.321

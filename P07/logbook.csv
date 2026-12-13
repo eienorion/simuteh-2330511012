@@ -1,0 +1,2 @@
+tanggal,kegiatan,yang dikerjakan,hasil,umpan balik mitra,rencana perbaikan
+2026-12-13,P7 segmentasi,"Bandingkan ambang, K-means, region growing, watershed; modul segmentasi.py",Akurasi kelas 0.967; galat jumlah 0.23,belum ada (overlay belum dipresentasikan ke mitra),uji pada foto nyata; setel jarak_min dan batas persen kelas bersama mitra

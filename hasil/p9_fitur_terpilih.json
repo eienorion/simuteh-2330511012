@@ -1,0 +1,14 @@
+{
+  "fitur": [
+    "jumlah_bercak",
+    "rerata_luas_bercak",
+    "hue01",
+    "persen_kuning",
+    "simpang_H"
+  ],
+  "kriteria": "F_kelas >= 2.0; F_kelas/F_kondisi >= 10.0; |r| >= 0.95 dengan fitur terpilih dibuang",
+  "dibuang_karena_korelasi": {
+    "hue02": "r = 0.95 dengan jumlah_bercak",
+    "persen_bercak": "r = 0.97 dengan jumlah_bercak"
+  }
+}

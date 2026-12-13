@@ -1,0 +1,9 @@
+citra,kelas,versi,detektor,jumlah titik,titik/10rb px daun,waktu (ms),nampan,daun sehat,sekitar bercak
+teh_041,berat,mentah,ORB,490,68.2,8.5,0.03,0.04,0.93
+teh_041,berat,mentah,SIFT,253,35.2,84.9,0.22,0.31,0.47
+teh_041,berat,praproses,ORB,468,65.1,8.5,0.01,0.05,0.94
+teh_041,berat,praproses,SIFT,111,15.5,76.6,0.17,0.15,0.68
+teh_001,sehat,mentah,ORB,218,26.1,5.6,0.43,0.57,0.0
+teh_001,sehat,mentah,SIFT,280,33.5,87.1,0.4,0.6,0.0
+teh_001,sehat,praproses,ORB,22,2.6,4.2,0.09,0.91,0.0
+teh_001,sehat,praproses,SIFT,183,21.9,82.7,0.38,0.62,0.0
